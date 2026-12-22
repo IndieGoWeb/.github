@@ -1,3 +1,5 @@
+[![IndieGoWeb: automation for small businesses and independent products](indiegoweb-intro.gif)](https://indiegoweb.com)
+
 ### IndieGoWeb Ltd
 
 UK software company building automation for small businesses and a small house of independent products. Source for the products is private; what you can try is linked below.
